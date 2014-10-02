@@ -1,11 +1,11 @@
 h1. as OAuth Client
 
-* [[Client/Init]]
+* [[Init|Client-Init]]
 
 h2. Authorization Request
 
-* [[Client/Code Flow]]
-* [[Client/Resource Access]]
+* [[Code Flow|Client-Code-Flow]]
+* [[Resource Access|Client-Resource-Access]]
 
 h2. as OAuth Server
 
