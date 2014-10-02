@@ -1,7 +1,4 @@
-h1. Client - Resource Access
-
 ```ruby
-# Resource Request
 access_token.get 'https://resource.server.example.com/me'
 ```
 
