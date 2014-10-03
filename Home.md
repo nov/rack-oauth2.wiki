@@ -1,7 +1,7 @@
 ## as OAuth Client
 
 * [[Init|Client-Init]]
-* [[Authorization Request|Client-AuthZ-Req]]
+* [[Obtain Access Token|Client-Obtain-Token]]
 * [[Resource Access|Client-Resource-Access]]
 
 ## as OAuth Server
