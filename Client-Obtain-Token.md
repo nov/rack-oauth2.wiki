@@ -37,3 +37,14 @@ Simply call
 ```ruby
 client.access_token! # => Rack::OAuth2::AccessTokens subclass
 ```
+
+## Resource Owner Credentials Flow
+
+In this flow, your client will obtain end-user's password at the OAuth Server, directly.
+This flow also doesn't need any redirect-based user interaction.
+Simple set username & password to the `client` instance, and call `client.access_token!`.
+
+```ruby
+client.resource_owner_credentials = 'username', 'password'
+client.access_token! # => Rack::OAuth2::AccessTokens subclass
+```
