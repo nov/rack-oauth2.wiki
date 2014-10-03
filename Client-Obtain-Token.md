@@ -51,3 +51,10 @@ Simply set username & password to the `client` instance, and call `client.access
 client.resource_owner_credentials = 'username', 'password'
 client.access_token! # => Rack::OAuth2::AccessTokens subclass
 ```
+
+## Refresh Token Flow
+
+```ruby
+client.refresh_token = '02e27f838b6e378eb1259...'
+client.access_token! # => Rack::OAuth2::AccessTokens subclass
+```
