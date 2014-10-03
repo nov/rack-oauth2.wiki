@@ -9,11 +9,12 @@ client = Rack::OAuth2::Client.new(
 )
 ```
 
-NOTE:
 rack-oauth2 uses `/oauth2/authorize` and `/oauth2/token` as default paths.
 In the above case, `client` uses
 * `https://server.example.com/oauth2/authorize` as Authorization Endpoint
 * `https://server.example.com/oauth2/token` as Token Endpoint
+
+If your client is Public Client, then omit `secret`.
 
 ## Customization
 
