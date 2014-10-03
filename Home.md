@@ -2,7 +2,7 @@
 
 * [[Setup Client|Client-Init]]
 * [[Obtain Access Token|Client-Obtain-Token]]
-* [[Access to Protected Resource|Client-Resource-Access]]
+* [[Access to Protected Resource|Client-Access-Resource]]
 
 ## as OAuth Server
 
