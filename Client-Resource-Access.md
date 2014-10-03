@@ -16,7 +16,7 @@ access_token = Rack::OAuth2::AccessToken::Bearer.new(
 
 Since MAC spec is dead before standardised, you won't need to use this type of tokens..
 
-## OAuth2-authenticated HTTP Request
+## Resource Request
 
 ```ruby
 access_token.get 'https://resource.server.example.com/me'
