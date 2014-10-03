@@ -35,11 +35,5 @@ Client Credentials Flow doesn't require any user interaction.
 Simply call
 
 ```ruby
-client.access_token!
-```
-
-or 
-
-```ruby
-client.access_token! :body
+client.access_token! # => Rack::OAuth2::AccessToken::Bearer (or other Rack::OAuth2::AccessTokens subclass)
 ```
