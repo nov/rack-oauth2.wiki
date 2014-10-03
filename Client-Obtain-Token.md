@@ -19,7 +19,7 @@ code = gets.strip
 
 # Token Request
 client.authorization_code = code
-client.access_token! # => Rack::OAuth2::AccessToken::Bearer (or other Rack::OAuth2::AccessTokens subclass)
+client.access_token! # => Rack::OAuth2::AccessTokens subclass
 ```
 
 rack-oauth2 uses `Authorization` header for Client Authentication as default.
@@ -35,5 +35,5 @@ Client Credentials Flow doesn't require any user interaction.
 Simply call
 
 ```ruby
-client.access_token! # => Rack::OAuth2::AccessToken::Bearer (or other Rack::OAuth2::AccessTokens subclass)
+client.access_token! # => Rack::OAuth2::AccessTokens subclass
 ```
