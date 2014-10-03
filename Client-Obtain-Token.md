@@ -17,3 +17,10 @@ code = gets.strip
 client.authorization_code = code
 client.access_token! # => Rack::OAuth2::AccessToken::Bearer (or other Rack::OAuth2::AccessTokens subclass)
 ```
+
+rack-oauth2 uses `Authorization` header for Client Authentication as default.
+If your OAuth Server doesn't support Basic Auth for Client Authentication and require including `client_secret` in request body, do
+
+```ruby
+client.access_token! :body
+```
