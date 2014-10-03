@@ -1,4 +1,4 @@
-## Code Flow (Code Grant)
+## Code Flow
 
 Code Flow would be the most basic flow to get an access token for server-side apps.
 
@@ -23,4 +23,12 @@ If your OAuth Server doesn't support Basic Auth for Client Authentication and re
 
 ```ruby
 client.access_token! :body
+```
+
+## Client Credentials Flow (a.k.a 2-legged)
+
+Client Credentials Flow doesn't require any user interaction.
+
+```ruby
+
 ```
