@@ -1,4 +1,4 @@
-h2. Code Flow (Code Grant)
+## Code Flow (Code Grant)
 
 ```ruby
 authorization_uri = client.authorization_uri(:scope => :user_about_me)

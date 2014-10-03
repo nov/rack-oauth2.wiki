@@ -1,9 +1,9 @@
-h2. as OAuth Client
+## as OAuth Client
 
 * [[Init|Client-Init]]
 * [[Authorization Request|Client-AuthZ-Req]]
 * [[Resource Access|Client-Resource-Access]]
 
-h2. as OAuth Server
+## as OAuth Server
 
 TODO:

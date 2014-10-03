@@ -1,4 +1,4 @@
-h2. Minimum Setting
+## Minimum Setting
 
 ```ruby
 client = Rack::OAuth2::Client.new(
@@ -9,9 +9,9 @@ client = Rack::OAuth2::Client.new(
 )
 ```
 
-NOTE: rack-oauth2 uses `/oauth2/authorize` and `/oauth2/token` as default paths.
+NOTE: rack-oauth2 uses ```/oauth2/authorize``` and ```/oauth2/token``` as default paths.
 
-h2. Customization
+## Customization
 
 You can optionally specify `authorization_endpoint` and/or `token_endpoint` as absolute/relative URLs.
 
