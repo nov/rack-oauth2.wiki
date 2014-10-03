@@ -1,3 +1,7 @@
+## Pre Requirements
+
+[[Initialize client first|Client-Init]].
+
 ## Code Flow
 
 Code Flow would be the most basic flow to get an access token for server-side apps.
