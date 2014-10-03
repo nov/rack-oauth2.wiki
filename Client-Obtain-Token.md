@@ -2,7 +2,16 @@
 
 [[Initialize client first|Client-Init]].
 
-## Code Flow
+## Basic Concept
+
+OAuth 2.0 defines several flows to obtain access tokens. (For more details, please consult the RFC6749)
+
+rack-oauth2 run each flow following
+
+1. set grant (the way to set grant is different in each flow)
+2. call `client.access_token!`
+
+### Code Flow
 
 Code Flow would be the most basic flow to get an access token for server-side apps.
 
@@ -30,29 +39,30 @@ If your OAuth Server doesn't support Basic Auth for Client Authentication and re
 client.access_token! :body
 ```
 
-## Client Credentials Flow (a.k.a 2-legged)
+### Client Credentials Flow (a.k.a 2-legged)
 
 Client Credentials Flow doesn't require any user interaction.
+
+More over, since you already set `client_secret` in client initialization, you don't need to set any grant here.
+
 Just call `client.access_token!`.
 
 ```ruby
 client.access_token! # => Rack::OAuth2::AccessTokens subclass
 ```
 
-## Resource Owner Credentials Flow
+### Resource Owner Credentials Flow
 
-In this flow, your client will obtain end-user's password at the OAuth Server, directly.
+In this flow, your client needs to obtain end-user's username & password directly.
 
-This flow also doesn't need any redirect-based user interaction.
-
-Simply set username & password to the `client` instance, and call `client.access_token!`.
+The way to obtain them is up to you.
 
 ```ruby
 client.resource_owner_credentials = 'username', 'password'
 client.access_token! # => Rack::OAuth2::AccessTokens subclass
 ```
 
-## Refresh Token Flow
+### Refresh Token Flow
 
 ```ruby
 client.refresh_token = '02e27f838b6e378eb1259...'
