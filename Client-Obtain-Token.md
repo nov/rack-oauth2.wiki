@@ -32,7 +32,14 @@ client.access_token! :body
 ## Client Credentials Flow (a.k.a 2-legged)
 
 Client Credentials Flow doesn't require any user interaction.
+Simply call
 
 ```ruby
+client.access_token!
+```
 
+or 
+
+```ruby
+client.access_token! :body
 ```
