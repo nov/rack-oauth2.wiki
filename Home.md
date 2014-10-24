@@ -12,21 +12,17 @@
 
 ### Note for OAuth Server Implementers
 
-Before starting OAuth2 server implementation, PLEASE UNDERSTAND [RFC 6749](https://tools.ietf.org/html/rfc6749) and [RFC 6750](https://tools.ietf.org/html/rfc6750).
+Before starting OAuth2 server implementation, read [RFC 6749](https://tools.ietf.org/html/rfc6749) and [RFC 6750](https://tools.ietf.org/html/rfc6750).
 
-This gem do low-level OAuth2 protocol works, but you need to define these things by yourself.
+This gem is designed for those who understand OAuth RFCs.
+
+Using this gem, you need to define these things by yourself.
 
 * Client Management Policy
 * API Security Policy
 * API Scope Design
 * Token Design (lifetime, opaque string or JWT etc.)
 * etc.
-
-This gem is designed for those who understand OAuth RFCs.
-
-If you haven't read them, but needs to implement OAuth2 server, USE OTHER GEMS.
-
-It seems there are [several OAuth2 server gems on top of this gem](https://www.ruby-toolbox.com/projects/rack-oauth2).
 
 ## Debugging
 
