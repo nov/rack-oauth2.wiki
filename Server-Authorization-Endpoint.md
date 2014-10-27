@@ -17,7 +17,7 @@ authorization_endpoint = Rack::OAuth2::Server::Authorize.new do |req, res|
         )
         res.code = authorization_code.token
       when :token
-        res.unsupported_response_type!
+        req.unsupported_response_type!
       end
       res.approve!
     else
@@ -40,7 +40,7 @@ Basically, what you need is
 
 `Rack::OAuth2::Server::Authorize` support `response_type=code` and `response_type=token` and set `:code` or `:token` to `req.response_type`.
 
-How to handle `req.response_type` is your responsibility.
+How to handle `req.response_type` is up to you.
 
 You can define other response types by defining extension classes under `Rack::OAuth2::Server::Authorize::Extension` namespace.
 
