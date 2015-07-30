@@ -42,18 +42,6 @@ If your OAuth Server doesn't support Basic Auth for Client Authentication and re
 client.access_token! :body
 ```
 
-### Client Credentials Flow (a.k.a 2-legged)
-
-Client Credentials Flow doesn't require any user interaction.
-
-More over, since you already set `client_secret` in client initialization, you don't need to set any grant here.
-
-Just call `client.access_token!`.
-
-```ruby
-client.access_token! # => Rack::OAuth2::AccessTokens subclass
-```
-
 ### Implicit Flow
 
 ```ruby
@@ -86,6 +74,18 @@ authorization_uri = client.authorization_uri(
 
 You'll get `access_token` out side of ruby world.
 After you get `code`, do same with code flow.
+
+### Client Credentials Flow (a.k.a 2-legged)
+
+Client Credentials Flow doesn't require any user interaction.
+
+More over, since you already set `client_secret` in client initialization, you don't need to set any grant here.
+
+Just call `client.access_token!`.
+
+```ruby
+client.access_token! # => Rack::OAuth2::AccessTokens subclass
+```
 
 ### Resource Owner Credentials Flow
 
