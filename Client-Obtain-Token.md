@@ -16,9 +16,12 @@ rack-oauth2 run each flow following
 Code Flow would be the most basic flow to get an access token for server-side apps.
 
 ```ruby
+session[:state] = SecureRandom.hex(16)
+
 # Authorization Request
 authorization_uri = client.authorization_uri(
-  scope: [:profile, :email]
+  scope: [:profile, :email],
+  state: session[:state]
 )
 `open "#{authorization_uri}"`
 
@@ -50,6 +53,39 @@ Just call `client.access_token!`.
 ```ruby
 client.access_token! # => Rack::OAuth2::AccessTokens subclass
 ```
+
+### Implicit Flow
+
+```ruby
+session[:state] = SecureRandom.hex(16)
+
+# Authorization Request
+authorization_uri = client.authorization_uri(
+  scope: [:profile, :email],
+  state: session[:state],
+  response_type: :token
+)
+`open "#{authorization_uri}"`
+```
+
+You'll get `access_token` out side of ruby world.
+
+### Hybrid Flow
+
+```ruby
+session[:state] = SecureRandom.hex(16)
+
+# Authorization Request
+authorization_uri = client.authorization_uri(
+  scope: [:profile, :email],
+  state: session[:state],
+  response_type: [:code, :token]
+)
+`open "#{authorization_uri}"`
+```
+
+You'll get `access_token` out side of ruby world.
+After you get `code`, do same with code flow.
 
 ### Resource Owner Credentials Flow
 
