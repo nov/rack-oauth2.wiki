@@ -42,6 +42,9 @@ If your OAuth Server doesn't support Basic Auth for Client Authentication and re
 client.access_token! :body
 ```
 
+If your OAuth Server requires JWT bearer client assertion (a.k.a. `private_key_jwt`) like iGov-complient IdPs, follow this gist.
+https://gist.github.com/nov/98d26044e2f7c5b7d8fdba2b9bd101b4
+
 ### Implicit Flow
 
 ```ruby
