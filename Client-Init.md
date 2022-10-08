@@ -33,7 +33,7 @@ client = Rack::OAuth2::Client.new(
 )
 ```
 
-If the host of 2 endpoints are same, but the path isn't mach rack-oauth2 default, you'll specify `host` and relative URLs.
+If the host of 2 endpoints are same, but the path doesn't match rack-oauth2 default, you'll specify `host` and relative URLs.
 
 ```ruby
 client = Rack::OAuth2::Client.new(

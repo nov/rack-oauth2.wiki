@@ -15,6 +15,5 @@ There are 4 resource endpoint error classes defined.
 * Rack::OAuth2::Server::Resource::BadRequest
 * Rack::OAuth2::Server::Resource::Forbidden
 * Rack::OAuth2::Server::Resource::Bearer::Unauthorized
-* Rack::OAuth2::Server::Resource::MAC::Unauthorized
 
 In rack applications, you can also call [protocol-defined error methods](https://github.com/nov/rack-oauth2/blob/master/lib/rack/oauth2/server/resource/error.rb#L40).

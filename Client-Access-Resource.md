@@ -12,16 +12,12 @@ access_token = Rack::OAuth2::AccessToken::Bearer.new(
 )
 ```
 
-### MAC Token
-
-Since MAC spec is dead before standardised, you won't need to use this type of tokens..
-
 ## Resource Request
 
 ```ruby
 access_token.get 'https://resource.server.example.com/me'
 ```
 
-`access_token` delegates `get`, `post`, `put` and `delete` to `HTTPClient` instance.
-Read `HTTPClient` documents for details.
-https://github.com/nahi/httpclient
+`access_token` delegates `get`, `post`, `put` and `delete` to `Faraday::Connection` instance.
+Read `Faraday` documents for details.
+https://github.com/lostisland/faraday
